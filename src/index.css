@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Pacifico&family=Poppins:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", system-ui, sans-serif;
+  --font-poppins: "Poppins", sans-serif;
+  --font-bebas: "Bebas Neue", sans-serif;
+  --font-pacifico: "Pacifico", cursive;
+}
+
+/* Neon Flicker Animations */
+.animate-neon-red {
+  animation: neon-flicker-red 3s infinite alternate;
+}
+
+.animate-neon-blue {
+  animation: neon-flicker-blue 4s infinite alternate;
+}
+
+.animate-neon-gold {
+  animation: neon-flicker-gold 5s infinite alternate;
+}
+
+@keyframes neon-flicker-red {
+  0%, 19%, 21%, 23%, 25%, 54%, 56%, 100% {
+    text-shadow: 
+      0 0 4px #fff,
+      0 0 8px #ff2a6d,
+      0 0 20px #ff2a6d,
+      0 0 40px #ff2a6d,
+      0 0 60px #ff2a6d;
+    color: #fff;
+    opacity: 1;
+  }
+  20%, 24%, 55% {
+    text-shadow: 
+      0 0 2px #ff2a6d,
+      0 0 4px #ff2a6d;
+    color: #ff8fa5;
+    opacity: 0.6;
+  }
+}
+
+@keyframes neon-flicker-blue {
+  0%, 29%, 31%, 33%, 35%, 64%, 66%, 100% {
+    text-shadow: 
+      0 0 4px #fff,
+      0 0 8px #05d9e8,
+      0 0 20px #05d9e8,
+      0 0 40px #05d9e8,
+      0 0 60px #05d9e8;
+    color: #fff;
+    opacity: 0.95;
+  }
+  30%, 34%, 65% {
+    text-shadow: 
+      0 0 2px #05d9e8;
+    color: #a3f7ff;
+    opacity: 0.5;
+  }
+}
+
+@keyframes neon-flicker-gold {
+  0%, 9%, 11%, 13%, 15%, 84%, 86%, 100% {
+    text-shadow: 
+      0 0 4px #fff,
+      0 0 8px #f5a623,
+      0 0 20px #f5a623,
+      0 0 40px #f5a623,
+      0 0 60px #f5a623;
+    color: #fff;
+    opacity: 1;
+  }
+  10%, 14%, 85% {
+    text-shadow: 
+      0 0 2px #f5a623;
+    color: #ffe8cc;
+    opacity: 0.6;
+  }
+}
+
+/* Custom Hide Scrollbar */
+::-webkit-scrollbar {
+  display: none;
+}
+html, body {
+  overflow: hidden;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: #0c0908;
+}
+
+/* 404 text texture */
+.text-texture-404 {
+  background-image: radial-gradient(circle, rgba(255,255,255,0.15) 1px, transparent 1px);
+  background-size: 8px 8px;
+  -webkit-background-clip: text;
+  background-clip: text;
+  text-shadow: 
+    0 4px 20px rgba(255, 255, 255, 0.1),
+    0 1px 2px rgba(255, 255, 255, 0.05);
+}

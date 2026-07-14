@@ -1,0 +1,6 @@
+{
+  "name": "Cinematic 404 Error Page",
+  "description": "An immersive, interactive cinematic 404 page featuring a Pixar-quality 3D beer mug with interactive cursor-tracking eyes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
